@@ -47,7 +47,7 @@ jobs:
          run: tar -cvf toolkit.tar  *
   
        - name: Archive repo
-         uses: actions/upload-artifact@v3
+         uses: actions/upload-artifact@v4
          with:
            name: perfsonar-toolkit-${{ matrix.os }}.tar
            path: toolkit.tar
